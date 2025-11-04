@@ -1,0 +1,201 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#bigbox{
+    height: 220%;
+    width: 89%;
+    background-color: rgb(40, 38, 38);
+    margin-top: 2%;
+    margin-left: 5%;
+    border-radius: 15px;
+    position: relative;
+    padding: 1%;
+}
+
+#contact{
+    position: absolute;
+    height: 56%;
+    width: 27%;
+    background: linear-gradient(to left,rgb(0, 0, 0),transparent);
+    border-radius: 15px;
+    padding-left: 2px;
+    padding-top: 7px;
+    
+}
+#image{
+    height: 150px;
+    width: 84%;
+    border-radius: 30px;
+    margin-left: 7%;
+}
+#name{
+    color: white;
+    text-align: center;
+    font-family:Verdana, Geneva, Tahoma, sans-serif;
+    max-width: 100%;
+    font-size: 15px;
+}
+#mail{
+    color: white;
+    font-size: 12px;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+#phone{
+    color: white;
+    font-size: 12px;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+#linkedin{
+    color: white;
+    font-size: 12px;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+#linkedin:hover,
+#linkedin:focus {
+  text-decoration: none;
+  color: #0077b5; /* LinkedIn brand blue */
+}
+
+#github{
+    color: white;
+    font-size: 12px;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+#github:hover,
+#github:focus {
+    text-decoration: none;
+    color: #4078c0; /* GitHub blue */
+}
+
+#location{
+    color: white;
+    font-size: 12px;
+    font-family:'Times New Roman', Times, serif;
+    text-decoration: none;
+}
+.section{
+    height: 5%;
+    width: 70%;
+    background: linear-gradient(to left,rgb(0, 0, 0),rgb(62, 60, 60));
+    position: absolute;
+    border-radius: 5px;
+    top: 1%;
+    left: 29%;
+}
+.section , a{
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+}
+#me{
+    height: 50%;
+    width: 70%;
+    background: linear-gradient(to right,rgb(0, 0, 0),rgb(37, 36, 36));
+    position: absolute;
+    left: 29%;
+    top: 7%;
+    border-radius: 5px;
+    padding: 6px;
+}
+#about{
+    color: goldenrod;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 2%;
+    font-size: 25px;
+    margin-top: 3%;
+}
+#about1{
+    color: rgb(161, 160, 160);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    margin-left: 2%;
+    font-weight:100;
+    font-size: 12px;
+    text-align: left;
+    font-style: normal;  
+}
+#skills{
+    color: goldenrod;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-left: 2%;
+    font-size: 25px;
+}
+#skills1{
+    color: white;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#box1{
+    height: 50px;
+    width: 220px;
+    background: linear-gradient(to right ,rgb(44, 43, 43),black);
+    border-radius: 10px;
+    padding: 8px;
+}
+#box1,p{
+    font-size: 10px;
+    color: rgb(255, 255, 211);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#box2{
+    height: 30px;
+    width: 220px;
+    background-color: rgb(17, 0, 255);
+    margin-left: 50%;
+    background: linear-gradient(to right ,rgb(44, 43, 43),black);
+    border-radius: 10px;
+    padding: 8px;
+}
+#box2,p{
+    font-size: 10px;
+    color: rgb(255, 255, 211);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#box3{
+    height: 30px;
+    width: 220px;
+    background-color: rgb(0, 255, 72);
+    background: linear-gradient(to right ,rgb(44, 43, 43),black);
+    border-radius: 10px;
+    padding: 8px;
+}
+#box3,p{
+    font-size: 10px;
+    color: rgb(255, 255, 211);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+#box4{
+    height: 30px;
+    width: 220px;
+    background-color: rgb(255, 0, 183);
+    margin-left: 50%;
+    background: linear-gradient(to right ,rgb(44, 43, 43),black);
+    border-radius: 10px;
+    padding: 5px;
+}
+#box4,p{
+    font-size: 10px;
+    color: rgb(255, 255, 211);
+    font-family:'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+
+#research{
+    height: 300px;
+    width: 500px;
+    margin-top: 68%;
+    margin-left: 12%;
+    border-radius: 20px;
+}
