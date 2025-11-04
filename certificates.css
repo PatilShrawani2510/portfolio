@@ -1,0 +1,105 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#bigbox{
+    height: 250%;
+    width: 89%;
+    background: linear-gradient(to right,transparent,rgb(79, 77, 77));
+    margin-top: 2%;
+    margin-left: 5%;
+    border-radius: 15px;
+    position: relative;
+    padding: 1%;
+}
+
+
+.section{
+    height: 5%;
+    width: 70%;
+    background: linear-gradient(to left,rgb(0, 0, 0),rgb(62, 60, 60));
+    position: absolute;
+    border-radius: 5px;
+    top: 1%;
+    left: 29%;
+}
+.section , a{
+    color: white;
+    text-decoration: none;
+    padding: 12px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 13px;
+}
+
+h1{
+    color: goldenrod;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    margin-top: 20px;
+    margin-left: -200px;
+    font-size: 35px;
+}
+#php{
+    height: 200px;
+    width: 300px;
+    background-image: url(./phpcourse.jpg);
+    object-fit: cover;
+    background-position: center;
+    background-size: contain;
+    border-radius: 10px;  
+    margin-left: -200px;
+}
+h2{
+    margin-left: 150px;
+    margin-top: -200px;
+    color: goldenrod;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+p{
+    color: aliceblue;
+    margin-left: 205px;
+    margin-top: -20px;
+}
+
+#java{
+    height: 200px;
+    width: 300px;
+    background-image: url(./java.png);
+    object-fit: cover;
+    background-position: center;
+    background-size: contain;
+    border-radius: 10px;
+    margin-left: 150px;
+    margin-top: 150px;
+}
+
+#java1{
+    margin-left: -45%;
+    color: goldenrod;
+}
+#java2{
+    columns: black;
+    margin-left: -32%;
+}
+#data{
+    height: 200px;
+    width: 300px;
+    background-image: url(./databricks.png);
+    object-fit: cover;
+    background-position: center;
+    background-size: contain;
+    border-radius: 10px;
+    margin-left: -200px;
+    margin-top: 190px;
+}
+#data2{
+    margin-top: 15px;
+    margin-left: 150px;
+}

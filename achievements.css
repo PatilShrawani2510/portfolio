@@ -1,0 +1,65 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,body{
+    height: 100%;
+    width: 100%;
+    background-color: black;
+}
+
+#innerbox{
+             /* center horizontally */
+    width: 700px;               /* force exact width  */
+    min-height: 500px;  
+    margin-left: 30px;        /* force at least this tall */
+    background-color: rgb(40,38,38);
+    border-radius: 15px;              /* space for children */
+    display: flex;              /* side-by-side layout */
+    flex-wrap: wrap;            /* stack on very small screens *               /* space between items */
+    justify-content: center;
+    align-items: flex-start;
+}
+
+#section {
+    width: 70%;
+    background: linear-gradient(to left, rgb(0, 0, 0), rgb(62, 60, 60));
+    position: fixed; /* so it stays on top when scrolling */
+    border-radius: 5px;
+    top: 10px;
+    left: 15%;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 8px 0;
+    z-index: 1000;
+     height: 12%;
+}
+
+#section a {
+    color: white;
+    text-decoration: none;
+    font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+    font-size: 14px;
+}
+
+#plants {
+    height: 200px;
+    width: 300px;
+    margin-left: -5%;
+    margin-top: 10%;
+    background-image: url(./research.png);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: contain;   /* This makes image fit perfectly */
+    background-color: rgb(40, 38, 38);    /* Optional: dark bg if image is small */
+    
+}
+#pd{
+    color: #fffacd;
+    margin-top: -3%;
+    padding: 25px;
+    font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
